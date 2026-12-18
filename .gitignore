@@ -9,6 +9,10 @@ __pycache__/
 # Personal interview preparation notes
 /interview_ques/
 
+# Keep only the dataset contract in version control
+/docs/*
+!/docs/DATASET.md
+
 # Local SQL queries and notebooks (may contain source data or saved outputs)
 /sql/
 *.[sS][qQ][lL]
