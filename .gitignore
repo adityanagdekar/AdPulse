@@ -1,0 +1,53 @@
+# Python environment and generated files
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Personal interview preparation notes
+/interview_ques/
+
+# Local SQL queries and notebooks (may contain source data or saved outputs)
+/sql/
+*.[sS][qQ][lL]
+*.ipynb
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+.aws/
+
+# All source datasets, reports, state, and generated analytical data
+/data/
+
+# Data exports outside the data directory
+*.parquet
+*.csv
+*.tsv
+*.jsonl
+*.ndjson
+*.avro
+*.orc
+*.feather
+*.arrow
+*.db
+*.sqlite
+*.sqlite3
+
+# Local Airflow and Spark runtime files
+logs/
+airflow.cfg
+airflow.db*
+airflow-webserver.pid
+webserver_config.py
+standalone_admin_password.txt
+simple_auth_manager_passwords.json*
+spark-warehouse/
+metastore_db/
+derby.log
+
+# macOS metadata
+.DS_Store
